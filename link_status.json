@@ -36,9 +36,9 @@
  },
  "12": {
   "state": "open",
-  "last": "expired",
-  "why": "HTTP 404",
-  "strikes": 1,
+  "last": "open",
+  "why": "ok",
+  "strikes": 0,
   "checked": "2026-11-27"
  },
  "11": {
