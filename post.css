@@ -1,0 +1,26 @@
+:root{--primary-blue:#1565ff;--primary-dark:#0d1117;--light-bg:#f4f6fa;--white:#fff;--muted-text:#6b7280;--border-color:#e5e9f0}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+body{background:var(--light-bg);color:#1a1a1a;line-height:1.8}
+a{color:inherit}
+.main-nav{background:var(--primary-dark);position:sticky;top:0;z-index:10}
+.nav-inner{max-width:1100px;margin:auto;display:flex;overflow-x:auto}
+.nav-inner a{color:#e5e7eb;padding:14px 20px;font-size:15px;font-weight:600;white-space:nowrap;text-decoration:none}
+.nav-inner a:hover{background:var(--primary-blue)}
+.single-wrapper{max-width:800px;margin:30px auto;padding:0 15px}
+.post-box{background:#fff;border-radius:12px;border:1px solid var(--border-color);overflow:hidden}
+.post-img{height:240px;display:flex;align-items:center;justify-content:center;padding:25px;border-bottom:1px solid var(--border-color)}
+.post-img img{max-width:100%;max-height:100%;object-fit:contain}
+.post-body{padding:28px}
+h1{font-size:24px;font-weight:800;color:var(--primary-dark);margin-bottom:15px;line-height:1.5}
+h2{font-size:19px;color:var(--primary-blue);margin:22px 0 8px}
+.meta{font-size:14px;color:var(--muted-text);display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:20px;padding-bottom:15px;border-bottom:1px solid var(--border-color)}
+.meta i{color:var(--primary-blue);margin-left:5px}
+.content{font-size:17px;color:#2d3748}
+.content p{margin-bottom:12px}
+.content ul{padding-right:22px;margin-bottom:12px}
+.notice{margin-top:22px;padding:14px 16px;background:#fff8e1;border:1px solid #ffe08a;border-radius:8px;font-size:14px}
+.apply-btn{display:block;text-align:center;background:var(--primary-blue);color:#fff;padding:15px;border-radius:8px;font-size:18px;font-weight:bold;text-decoration:none;margin-top:25px}
+.apply-btn:hover{background:#0a3fa8}
+.back{margin:20px 0;font-weight:bold}
+.foot{background:var(--primary-dark);color:#9aa4b2;text-align:center;padding:25px 15px;font-size:13px;margin-top:30px}
+.foot a{color:#cfd8e3;text-decoration:none}

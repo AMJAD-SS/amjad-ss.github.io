@@ -11,7 +11,10 @@
      crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>موقع متكاملون - وظائف ومساعدات</title>
+    <title>موقع متكاملون - وظائف ومساعدات في قطاع غزة</title>
+    <meta name="description" content="موقع متكاملون: أحدث الوظائف الشاغرة والمساعدات الإنسانية وفرص الخريجين والمنح في قطاع غزة، مع شرح الشروط وطريقة التقديم.">
+    <link rel="canonical" href="https://bizgoo.me/">
+    <meta property="og:type" content="website"><meta property="og:title" content="موقع متكاملون - وظائف ومساعدات في قطاع غزة"><meta property="og:description" content="أحدث الوظائف والمساعدات والفرص لأهلنا في قطاع غزة"><meta property="og:url" content="https://bizgoo.me/"><meta property="og:image" content="https://bizgoo.me/logo.png">
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -112,6 +115,7 @@
                 <a href="about.html">من نحن</a>
                 <a href="privacy.html">سياسة الخصوصية</a>
                 <a href="terms.html">شروط الاستخدام</a>
+                <a href="contact.html">تواصل معنا</a>
             </div>
             <div class="top-social">
                 <a href="https://www.facebook.com/profile.php?id=61596492620723" target="_blank"><i class="fab fa-facebook-f"></i></a>
@@ -149,45 +153,69 @@
             <!-- قسم المنشورات الذكي: يجلب البيانات تلقائياً من ملف JSON -->
             <!-- ==================================================== -->
             <div id="posts-container">
-                <!-- الجافا سكريبت ستقوم ببناء وحقن البطاقات الأفقية هنا تلقائياً -->
-            </div>
-
-            <script>
-                // جلب البيانات من نفس ملف jobs.json الرئيسي لتوحيد النشر
-                fetch('jobs.json')
-                    .then(response => response.json())
-                    .then(data => {
-                        const postsContainer = document.getElementById('posts-container');
-                        postsContainer.innerHTML = ''; // تنظيف الكرت الثابت القديم
-
-                        if (data.length === 0) {
-                            postsContainer.innerHTML = '<div class="text-center text-muted my-4">لا توجد إعلانات منشورة حالياً.</div>';
-                            return;
-                        }
-
-                        // ترتيب وعرض آخر 5 منشورات مضافة في ملف الـ JSON لتبدو الصفحة الرئيسية متناسقة
-                        const latestPosts = data.slice(0, 5);
-
-                        latestPosts.forEach(job => {
-                           const postHtml = `
-    <article class="post-card-horizontal">
-        <div class="post-card-thumb">
-            <a href="job-un.html"><img src="${job.image || 'logo.png'}" alt="${job.title}"></a>
-        </div>
-        <div class="post-card-content">
-            <span class="post-card-badge">${job.company}</span>
-            <h3><a href="job-un.html">${job.title}</a></h3>
-            <div class="post-card-meta">📅 ${job.date}</div>
-            <p class="post-card-excerpt">${job.details}</p>
-            <a href="job-un.html" class="read-more-btn">اقرأ المزيد</a>
-        </div>
-    </article>
-`;
-                            postsContainer.innerHTML += postHtml;
-                        });
-                    })
-                    .catch(error => console.error('خطأ في مزامنة بيانات الصفحة الرئيسية:', error));
-            </script>
+<!--POSTS_START-->
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/14.html"><img src="/%D9%81%D8%B1%D8%B5%D8%A9%20%D8%B9%D9%85%D9%84.png" alt="إعلان فرص عمل ميدانية" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">إعلان فرص عمل ميدانية</span>
+<h3><a href="/jobs/14.html">مطلوب عمال بناء لإزالة الركام</a></h3>
+<div class="post-card-meta"></div>
+<p class="post-card-excerpt">فرصة عمل ميدانية مخصصة لعمال البناء والمهنيين للمشاركة في أعمال إزالة الركام وتجهيز المواقع وفق إجراءات السلامة المهنية.</p>
+<a href="/jobs/14.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/13.html"><img src="/NRC.jpg" alt="المجلس النرويجي للاجئين (NRC)" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">المجلس النرويجي للاجئين (NRC)</span>
+<h3><a href="/jobs/13.html">فرصة عمل في غزة: مسؤول فني لبرنامج المساعدة القانونية (ICLA Technical Officer)</a></h3>
+<div class="post-card-meta">📅 20 نوفمبر 2026</div>
+<p class="post-card-excerpt">وظيفة مسؤول فني لبرنامج المساعدة القانونية لدى المجلس النرويجي للاجئين في غزة، للمحامين من سكان القطاع، عقد 5 أشهر.</p>
+<a href="/jobs/13.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/12.html"><img src="/ACTED.png" alt="منظمة Acted" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">منظمة Acted</span>
+<h3><a href="/jobs/12.html">فرصة عمل دولية: مدير الأمن القطري (Country Security Manager) - غزة</a></h3>
+<div class="post-card-meta">📅 20 نوفمبر 2026</div>
+<p class="post-card-excerpt">وظيفة دولية لمدير الأمن القطري في غزة لدى منظمة Acted، عقد 6 أشهر ببدء في نوفمبر 2026.</p>
+<a href="/jobs/12.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/11.html"><img src="/ACTED.png" alt="منظمة Acted" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">منظمة Acted</span>
+<h3><a href="/jobs/11.html">فرصة عمل دولية: منسق فني للتعافي المبكر (Early Recovery Technical Coordinator) - غزة</a></h3>
+<div class="post-card-meta">📅 20 نوفمبر 2026</div>
+<p class="post-card-excerpt">وظيفة دولية لمنسق فني للتعافي المبكر في غزة لدى منظمة Acted، عقد 6 أشهر، التقديم بالسيرة الذاتية ورسالة دافع.</p>
+<a href="/jobs/11.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/10.html"><img src="/WFP.png" alt="برنامج الأغذية العالمي (WFP)" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">برنامج الأغذية العالمي (WFP)</span>
+<h3><a href="/jobs/10.html">إعلان توظيف شاغر: استشاري جمع محتوى (Consultant Content Collector) - غزة</a></h3>
+<div class="post-card-meta">📅 20 نوفمبر 2026</div>
+<p class="post-card-excerpt">أعلن برنامج الأغذية العالمي (WFP) عن توفر فرصة عمل شاغرة بمسمى استشاري جمع محتوى (Consultant Content Collector) للعمل في قطاع غزة.</p>
+<a href="/jobs/10.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/9.html"><img src="/WHO.jpg" alt="منظمة الصحة العالمية (WHO)" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">منظمة الصحة العالمية (WHO)</span>
+<h3><a href="/jobs/9.html">إعلان توظيف شاغر: مساعد برنامج (Programme Assistant) - غزة</a></h3>
+<div class="post-card-meta">📅 20 نوفمبر 2026</div>
+<p class="post-card-excerpt">وظيفة شاغرة لمساعد برنامج في مكتب منظمة الصحة العالمية في غزة، دوام كامل لمدة 12 شهراً، وآخر موعد للتقديم 9 ديسمبر 2026.</p>
+<a href="/jobs/9.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/8.html"><img src="/IHH.png" alt="هيئة الإغاثة الإنسانية التركية (IHH)" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">هيئة الإغاثة الإنسانية التركية (IHH)</span>
+<h3><a href="/jobs/8.html">فتح باب التسجيل لكفالة الأيتام في قطاع غزة (مواليد 2012 - 2026)</a></h3>
+<div class="post-card-meta">📅 19 نوفمبر 2026</div>
+<p class="post-card-excerpt">فتح باب تسجيل الأيتام المولودين بين 2012 و2026 والمقيمين في قطاع غزة لدى هيئة الإغاثة الإنسانية التركية IHH.</p>
+<a href="/jobs/8.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/7.html"><img src="/dwr.jpeg" alt="منظمة أطباء بلا حدود (MSF)" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">منظمة أطباء بلا حدود (MSF)</span>
+<h3><a href="/jobs/7.html">فرص عمل جديدة لدى منظمة أطباء بلا حدود (أخصائي نفسي، موظف تعزيز الصحة والمشاركة المجتمعية)</a></h3>
+<div class="post-card-meta">📅 19 نوفمبر 2026</div>
+<p class="post-card-excerpt">أعلنت منظمة أطباء بلا حدود (MSF) عن توفر فرص عمل جديدة: أولاً: أخصائي/ة نفسي (Psychologist) لتخصصات علم النفس أو الإرشاد النفسي. ثانياً: موظف/ة تعزيز الصحة والمشاركة المجتمعية (HPCE Manager) لمشروع غزة لتخصصات العلوم...</p>
+<a href="/jobs/7.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/6.html"><img src="/prcs.png" alt="جمعية الهلال الأحمر الفلسطيني" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">جمعية الهلال الأحمر الفلسطيني</span>
+<h3><a href="/jobs/6.html">إعلان توظيف وظيفة (مراقب عمال)</a></h3>
+<div class="post-card-meta">📅 18 نوفمبر 2026</div>
+<p class="post-card-excerpt">أعلنت جمعية الهلال الأحمر الفلسطيني عن حاجتها لشغل وظيفة (مراقب عمال). المؤهلات العلمية المطلوبة: شهادة الثانوية العامة كحد أدنى، ويفضل الحصول على دبلوم أو مؤهل مهني/فني في مجال البناء أو الإنشاءات.</p>
+<a href="/jobs/6.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<article class="post-card-horizontal"><div class="post-card-thumb"><a href="/jobs/5.html"><img src="/wew.png" alt="منظمة WeWorld" loading="lazy"></a></div>
+<div class="post-card-content"><span class="post-card-badge">منظمة WeWorld</span>
+<h3><a href="/jobs/5.html">إعلان فرص عمل جديدة عبر منظمة WeWorld</a></h3>
+<div class="post-card-meta">📅 18 نوفمبر 2026</div>
+<p class="post-card-excerpt">أعلنت منظمة WeWorld عن توفر فرص عمل جديدة، ويمكن للراغبين بالتقدم التقديم مباشرة عبر الرابط المعتمد للإبليكيشن الخاص بالوظائف.</p>
+<a href="/jobs/5.html" class="read-more-btn">اقرأ المزيد</a></div></article>
+<!--POSTS_END-->
+</div>
             <!-- ==================================================== -->
 
             <!-- ==================================================== -->
@@ -222,6 +250,7 @@
                 <p><a href="about.html">من نحن</a></p>
                 <p><a href="privacy.html">سياسة الخصوصية</a></p>
                 <p><a href="terms.html">شروط الاستخدام</a></p>
+                <p><a href="contact.html">تواصل معنا</a></p>
             </div>
         </div>
         <div class="copyright-bar">جميع الحقوق محفوظة © 2026 — موقع متكاملون</div>
