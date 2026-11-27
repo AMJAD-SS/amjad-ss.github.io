@@ -1,4 +1,11 @@
 {
+ "27": {
+  "state": "open",
+  "last": "open",
+  "why": "ok",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
  "26": {
   "state": "unverified",
   "last": "unverified",
