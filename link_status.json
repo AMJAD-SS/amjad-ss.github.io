@@ -1,4 +1,18 @@
 {
+ "24": {
+  "state": "unverified",
+  "last": "unverified",
+  "why": "HTTP 401",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
+ "23": {
+  "state": "unverified",
+  "last": "unverified",
+  "why": "HTTP 401",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
  "22": {
   "state": "open",
   "last": "open",
