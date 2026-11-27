@@ -1,4 +1,39 @@
 {
+ "22": {
+  "state": "open",
+  "last": "open",
+  "why": "ok",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
+ "21": {
+  "state": "open",
+  "last": "open",
+  "why": "ok",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
+ "20": {
+  "state": "unverified",
+  "last": "unverified",
+  "why": "HTTP 401",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
+ "19": {
+  "state": "unverified",
+  "last": "unverified",
+  "why": "page empty or JS-only",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
+ "18": {
+  "state": "unverified",
+  "last": "unverified",
+  "why": "page empty or JS-only",
+  "strikes": 0,
+  "checked": "2026-11-27"
+ },
  "17": {
   "state": "open",
   "last": "open",
