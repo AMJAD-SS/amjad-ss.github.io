@@ -16,6 +16,22 @@ def img(j): return "/" + urllib.parse.quote(j.get("image") or "logo.png")
 def company(j): return j.get("company") or j.get("organization") or ""
 def url(j): return "/jobs/%s.html" % j["id"]
 def cat_key(j): return "jobs" if j.get("category") == "وظائف" else j.get("category")
+STATUS = {}
+def load_status():
+    global STATUS
+    try: STATUS = json.load(open("link_status.json", encoding="utf-8"))
+    except Exception: STATUS = {}
+def is_expired(j):
+    """Expired only on clear signals: manual flag, past deadline_date (YYYY-MM-DD), or link checker confirmed closed."""
+    import datetime
+    if j.get("expired") is True: return True
+    d = j.get("deadline_date")
+    if d:
+        try:
+            if datetime.date.fromisoformat(d) < datetime.date.today(): return True
+        except ValueError: pass
+    return STATUS.get(str(j["id"]), {}).get("state") == "expired"
+
 def short(s, n=155):
     s = re.sub(r"\s+", " ", s or "").strip()
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + "..."
@@ -44,6 +60,9 @@ def page(j):
         body += "<h2>ملاحظات مهمة</h2><p>%s</p>" % e(j["notes"])
     body += '<div class="notice">تنبيه: موقع متكاملون ليس جهة توظيف ولا يطلب أي رسوم. التقديم يتم فقط عبر الرابط الرسمي للجهة المعلنة. لا تدفع مالاً لأي شخص مقابل وظيفة أو مساعدة. تأكد من التفاصيل والمواعيد من مصدر الإعلان.</div>'
     link = j.get("apply_url") or j.get("link")
+    exp = is_expired(j)
+    banner = '<div class="expired-banner">انتهى التقديم على هذه الفرصة. نترك الإعلان للمعلومات فقط.</div>' if exp else ""
+    button = '<span class="apply-btn disabled">انتهى التقديم</span>' if exp else f'<a href="{e(link)}" class="apply-btn" target="_blank" rel="noopener nofollow"><i class="fas fa-paper-plane"></i> الانتقال إلى رابط التقديم الرسمي</a>'
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -66,10 +85,10 @@ def page(j):
 <article class="post-box">
 <div class="post-img"><img src="{img(j)}" alt="{e(comp or title)}"></div>
 <div class="post-body">
-<h1>{e(title)}</h1>
+{banner}<h1>{e(title)}</h1>
 <div class="meta">{"".join(rows)}</div>
 <div class="content">{body}</div>
-<a href="{e(link)}" class="apply-btn" target="_blank" rel="noopener nofollow"><i class="fas fa-paper-plane"></i> الانتقال إلى رابط التقديم الرسمي</a>
+{button}
 </div></article>
 <p class="back"><a href="/index.html">&larr; العودة للرئيسية</a></p>
 </div>
@@ -79,13 +98,14 @@ def page(j):
 
 def card(j):
     return f"""<article class="post-card-horizontal"><div class="post-card-thumb"><a href="{url(j)}"><img src="{img(j)}" alt="{e(company(j) or j['title'])}" loading="lazy"></a></div>
-<div class="post-card-content"><span class="post-card-badge">{e(company(j) or CATS.get(cat_key(j),''))}</span>
+<div class="post-card-content"><span class="post-card-badge">{e(company(j) or CATS.get(cat_key(j),''))}</span>{' <span class="post-card-badge" style="background:#b91c1c">انتهى التقديم</span>' if is_expired(j) else ''}
 <h3><a href="{url(j)}">{e(j['title'])}</a></h3>
 <div class="post-card-meta">{('📅 ' + e(j['date'])) if j.get('date') else ''}</div>
 <p class="post-card-excerpt">{e(short(j.get('summary') or j.get('details'), 220))}</p>
 <a href="{url(j)}" class="read-more-btn">اقرأ المزيد</a></div></article>"""
 
 def main():
+    load_status()
     jobs = json.load(open("jobs.json", encoding="utf-8"))
     jobs = sorted(jobs, key=lambda j: j["id"], reverse=True)  # newest first, by id
     os.makedirs("jobs", exist_ok=True)
@@ -101,6 +121,7 @@ def main():
     for u, d in urls:
         sm.append("<url><loc>%s%s</loc>%s</url>" % (SITE, html.escape(u), "<lastmod>%s</lastmod>" % d if d else ""))
     sm.append("</urlset>")
+    json.dump({str(j["id"]): True for j in jobs if is_expired(j)}, open("expired.json", "w"))
     open("sitemap.xml", "w", encoding="utf-8").write("\n".join(sm) + "\n")
     print("built", len(jobs), "posts")
 main()

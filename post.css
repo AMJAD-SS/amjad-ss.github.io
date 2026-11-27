@@ -24,3 +24,5 @@ h2{font-size:19px;color:var(--primary-blue);margin:22px 0 8px}
 .back{margin:20px 0;font-weight:bold}
 .foot{background:var(--primary-dark);color:#9aa4b2;text-align:center;padding:25px 15px;font-size:13px;margin-top:30px}
 .foot a{color:#cfd8e3;text-decoration:none}
+.expired-banner{background:#fee2e2;border:1px solid #fca5a5;color:#991b1b;padding:12px 16px;border-radius:8px;margin-bottom:16px;font-weight:bold}
+.apply-btn.disabled{background:#9ca3af;cursor:not-allowed}

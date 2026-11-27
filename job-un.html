@@ -132,9 +132,8 @@
             document.getElementById('page-title').innerText = categoryNames[currentCat];
         }
 
-        fetch('jobs.json')
-            .then(response => response.json())
-            .then(data => {
+        Promise.all([fetch('jobs.json').then(r => r.json()), fetch('expired.json').then(r => r.json()).catch(() => ({}))])
+            .then(([data, expiredMap]) => {
                 data.sort((a, b) => b.id - a.id);
                 data.forEach(x => { if (x.category === 'وظائف') x.category = 'jobs'; x.company = x.company || x.organization || ''; });
                 const container = document.getElementById('jobs-grid-container');
@@ -164,7 +163,7 @@
                                     
                                     <div style="font-size: 13px; color: var(--muted-text); display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 15px;">
                                         <span><i class="far fa-building" style="color: var(--primary-blue); margin-left: 5px;"></i>المؤسسة: ${job.company}</span>
-                                        <span><i class="far fa-calendar-alt" style="color: var(--primary-blue); margin-left: 5px;"></i>${job.date}</span>
+                                        <span><i class="far fa-calendar-alt" style="color: var(--primary-blue); margin-left: 5px;"></i>${job.date || ''}</span>${expiredMap[job.id] ? '<span style="background:#b91c1c;color:#fff;padding:1px 8px;border-radius:4px;font-weight:bold">انتهى التقديم</span>' : ''}
                                     </div>
                                     
                                     <div style="font-size: 15px; color: #2d3748; margin-bottom: 25px; text-align: justify; flex-grow: 1;">
