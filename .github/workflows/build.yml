@@ -4,6 +4,8 @@ on:
     paths:
       - 'jobs.json'
       - '.github/workflows/build.yml'
+  schedule:
+    - cron: '17 4 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 check_links.py
       - run: python3 build.py
       - run: rm -f [0-9]*.html
       - run: |
