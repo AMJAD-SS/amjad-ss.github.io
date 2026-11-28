@@ -1,4 +1,11 @@
 {
+ "31": {
+  "state": "open",
+  "last": "open",
+  "why": "ok",
+  "strikes": 0,
+  "checked": "2026-11-28"
+ },
  "30": {
   "state": "open",
   "last": "open",
@@ -142,7 +149,7 @@
  "10": {
   "state": "unverified",
   "last": "unverified",
-  "why": "HTTP 429",
+  "why": "page empty or JS-only",
   "strikes": 0,
   "checked": "2026-11-28"
  },
