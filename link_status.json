@@ -142,7 +142,7 @@
  "10": {
   "state": "unverified",
   "last": "unverified",
-  "why": "page empty or JS-only",
+  "why": "HTTP 429",
   "strikes": 0,
   "checked": "2026-11-28"
  },
