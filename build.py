@@ -4,7 +4,7 @@ Run:  python3 build.py   (also runs automatically on GitHub when jobs.json chang
 import json, html, re, os, urllib.parse
 SITE = "https://bizgoo.me"
 MONTHS = {"يناير":1,"فبراير":2,"مارس":3,"أبريل":4,"ابريل":4,"نيسان":4,"مايو":5,"يونيو":6,"يوليو":7,"أغسطس":8,"اغسطس":8,"سبتمبر":9,"أكتوبر":10,"اكتوبر":10,"نوفمبر":11,"ديسمبر":12}
-CATS = {"aid":"المساعدات","jobs":"الوظائف","grads":"الخريجين","economy":"الاقتصاد","education":"التعليم","health":"الصحة","وظائف":"الوظائف"}
+CATS = {"aid":"المساعدات","jobs":"الوظائف","grads":"الخريجين","economy":"الاقتصاد","education":"التعليم","health":"الصحة","guides":"أدلة","وظائف":"الوظائف"}
 e = lambda s: html.escape(str(s or ""), quote=True)
 
 def iso(date):
@@ -37,7 +37,7 @@ def short(s, n=155):
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + "..."
 
 NAV = """<nav class="main-nav"><div class="nav-inner">
-<a href="/index.html">الرئيسية</a><a href="/job-un.html?cat=aid">المساعدات</a><a href="/job-un.html?cat=jobs">الوظائف</a><a href="/job-un.html?cat=grads">الخريجين</a><a href="/job-un.html?cat=economy">الاقتصاد</a><a href="/job-un.html?cat=education">التعليم</a><a href="/job-un.html?cat=health">الصحة</a><a href="/contact.html">تواصل معنا</a>
+<a href="/index.html">الرئيسية</a><a href="/job-un.html?cat=aid">المساعدات</a><a href="/job-un.html?cat=jobs">الوظائف</a><a href="/job-un.html?cat=grads">الخريجين</a><a href="/job-un.html?cat=economy">الاقتصاد</a><a href="/job-un.html?cat=education">التعليم</a><a href="/job-un.html?cat=health">الصحة</a><a href="/job-un.html?cat=guides">أدلة</a><a href="/contact.html">تواصل معنا</a>
 </div></nav>"""
 
 def page(j):
@@ -50,6 +50,10 @@ def page(j):
     if j.get("location"): rows.append('<span><i class="fas fa-map-marker-alt"></i> الموقع: %s</span>' % e(j["location"]))
     if j.get("type"): rows.append('<span><i class="fas fa-briefcase"></i> النوع: %s</span>' % e(j["type"]))
     body = "<p>%s</p>" % e(j.get("details"))
+    for sec in j.get("sections") or []:
+        if sec.get("h2"): body += "<h2>%s</h2>" % e(sec["h2"])
+        for p in sec.get("paras") or []: body += "<p>%s</p>" % e(p)
+        if sec.get("bullets"): body += "<ul>%s</ul>" % "".join("<li>%s</li>" % e(x) for x in sec["bullets"])
     if j.get("requirements"):
         body += "<h2>الشروط والمتطلبات</h2><ul>%s</ul>" % "".join("<li>%s</li>" % e(x) for x in j["requirements"])
     if j.get("documents"):
@@ -62,7 +66,9 @@ def page(j):
     link = j.get("apply_url") or j.get("link")
     exp = is_expired(j)
     banner = '<div class="expired-banner">انتهى التقديم على هذه الفرصة. نترك الإعلان للمعلومات فقط.</div>' if exp else ""
-    button = '<span class="apply-btn disabled">انتهى التقديم</span>' if exp else f'<a href="{e(link)}" class="apply-btn" target="_blank" rel="noopener nofollow"><i class="fas fa-paper-plane"></i> الانتقال إلى رابط التقديم الرسمي</a>'
+    if exp: button = '<span class="apply-btn disabled">انتهى التقديم</span>'
+    elif link: button = f'<a href="{e(link)}" class="apply-btn" target="_blank" rel="noopener nofollow"><i class="fas fa-paper-plane"></i> الانتقال إلى رابط التقديم الرسمي</a>'
+    else: button = ""
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -115,7 +121,7 @@ def main():
     cards = "\n".join(card(j) for j in jobs[:10])
     idx = re.sub(r"(<!--POSTS_START-->).*?(<!--POSTS_END-->)", lambda m: m.group(1) + "\n" + cards + "\n" + m.group(2), idx, flags=re.S)
     open("index.html", "w", encoding="utf-8").write(idx)
-    urls = [("/index.html", None)] + [("/job-un.html?cat=" + c, None) for c in ["aid","jobs","grads","economy","education","health"]] + [("/about.html", None),("/contact.html", None),("/privacy.html", None),("/terms.html", None)]
+    urls = [("/index.html", None)] + [("/job-un.html?cat=" + c, None) for c in ["aid","jobs","grads","economy","education","health","guides"]] + [("/about.html", None),("/contact.html", None),("/privacy.html", None),("/terms.html", None)]
     urls += [(url(j), iso(j.get("date"))) for j in jobs]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, d in urls:
@@ -125,3 +131,4 @@ def main():
     open("sitemap.xml", "w", encoding="utf-8").write("\n".join(sm) + "\n")
     print("built", len(jobs), "posts")
 main()
+

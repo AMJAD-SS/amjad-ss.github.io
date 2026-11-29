@@ -99,6 +99,7 @@
             <a href="job-un.html?cat=economy">الاقتصاد</a>
             <a href="job-un.html?cat=education">التعليم</a>
             <a href="job-un.html?cat=health">الصحة</a>
+            <a href="job-un.html?cat=guides">أدلة</a>
             <a href="contact.html">تواصل معنا</a>
         </div>
     </nav>
@@ -125,7 +126,8 @@
             'grads': 'قسم الخريجين',
             'economy': 'قسم الاقتصاد',
             'education': 'قسم التعليم',
-            'health': 'قسم الصحة'
+            'health': 'قسم الصحة',
+            'guides': 'قسم الأدلة والشروحات'
         };
 
         if (currentCat && categoryNames[currentCat]) {
@@ -172,7 +174,7 @@
                                     
                                     <div class="action-button-container mt-auto">
                                         <a href="/jobs/${job.id}.html" class="apply-now-btn">
-    <i class="fas fa-eye" style="margin-left: 5px;"></i> عرض التفاصيل ورابط التسجيل
+    <i class="fas fa-eye" style="margin-left: 5px;"></i> ${job.category === 'guides' ? 'اقرأ الدليل كاملاً' : 'عرض التفاصيل ورابط التسجيل'}
 </a>
                                     </div>
                                 </div>
@@ -186,3 +188,4 @@
     </script>
 </body>
 </html>
+
