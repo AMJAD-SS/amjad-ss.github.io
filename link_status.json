@@ -1,4 +1,18 @@
 {
+ "38": {
+  "state": "unverified",
+  "last": "unverified",
+  "why": "page empty or JS-only",
+  "strikes": 0,
+  "checked": "2026-11-30"
+ },
+ "37": {
+  "state": "unverified",
+  "last": "unverified",
+  "why": "page empty or JS-only",
+  "strikes": 0,
+  "checked": "2026-11-30"
+ },
  "36": {
   "state": "open",
   "last": "open",
