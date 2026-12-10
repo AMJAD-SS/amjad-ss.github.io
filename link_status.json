@@ -4,272 +4,272 @@
   "last": "unverified",
   "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "38": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "37": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "36": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "35": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "34": {
   "state": "unverified",
   "last": "unverified",
   "why": "error ValueError",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "33": {
   "state": "unverified",
   "last": "unverified",
   "why": "error ValueError",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "32": {
   "state": "unverified",
   "last": "unverified",
   "why": "error ValueError",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "31": {
   "state": "expired",
   "last": "expired",
   "why": "HTTP 404",
-  "strikes": 9,
-  "checked": "2026-12-09"
+  "strikes": 10,
+  "checked": "2026-12-10"
  },
  "30": {
   "state": "expired",
   "last": "expired",
   "why": "HTTP 404",
-  "strikes": 9,
-  "checked": "2026-12-09"
+  "strikes": 10,
+  "checked": "2026-12-10"
  },
  "29": {
   "state": "expired",
   "last": "expired",
   "why": "HTTP 404",
-  "strikes": 2,
-  "checked": "2026-12-09"
+  "strikes": 3,
+  "checked": "2026-12-10"
  },
  "28": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "27": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "26": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "25": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "24": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "23": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "22": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "21": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "20": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 401",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "19": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "18": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "17": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "16": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "15": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "14": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "13": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "12": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "11": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "10": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 429",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "9": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "8": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "7": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "6": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 401",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "5": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "4": {
   "state": "unverified",
   "last": "unverified",
   "why": "error URLError",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "3": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "2": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  },
  "1": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  }
 }
