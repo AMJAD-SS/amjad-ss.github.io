@@ -1,275 +1,275 @@
 {
  "39": {
-  "state": "open",
-  "last": "open",
-  "why": "ok",
+  "state": "unverified",
+  "last": "unverified",
+  "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "38": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "37": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "36": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "35": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "34": {
   "state": "unverified",
   "last": "unverified",
   "why": "error ValueError",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "33": {
   "state": "unverified",
   "last": "unverified",
   "why": "error ValueError",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "32": {
   "state": "unverified",
   "last": "unverified",
   "why": "error ValueError",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "31": {
   "state": "expired",
   "last": "expired",
   "why": "HTTP 404",
-  "strikes": 12,
-  "checked": "2026-12-12"
+  "strikes": 13,
+  "checked": "2026-12-13"
  },
  "30": {
   "state": "expired",
   "last": "expired",
   "why": "HTTP 404",
-  "strikes": 12,
-  "checked": "2026-12-12"
+  "strikes": 13,
+  "checked": "2026-12-13"
  },
  "29": {
   "state": "expired",
   "last": "expired",
   "why": "HTTP 404",
-  "strikes": 5,
-  "checked": "2026-12-12"
+  "strikes": 6,
+  "checked": "2026-12-13"
  },
  "28": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "27": {
-  "state": "open",
-  "last": "open",
-  "why": "ok",
+  "state": "unverified",
+  "last": "unverified",
+  "why": "error URLError",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "26": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "25": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "24": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "23": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "22": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "21": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "20": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 401",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "19": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "18": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "17": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "16": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "15": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "14": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "13": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "12": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "11": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "10": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 429",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "9": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "8": {
   "state": "open",
   "last": "open",
   "why": "ok",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "7": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "6": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 401",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "5": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "4": {
   "state": "unverified",
   "last": "unverified",
   "why": "error URLError",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "3": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "2": {
   "state": "unverified",
   "last": "unverified",
   "why": "page empty or JS-only",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  },
  "1": {
   "state": "unverified",
   "last": "unverified",
   "why": "HTTP 403",
   "strikes": 0,
-  "checked": "2026-12-12"
+  "checked": "2026-12-13"
  }
 }
